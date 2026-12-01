@@ -97,3 +97,67 @@ Los datos estructurados de este repositorio se publican bajo **CC BY 4.0**, salv
 - `v1.2.0` — Arquitectura completa de datos estructurados, visor HTML, metadatos académicos, reglas de contenido dinámico, inventario de entidades, datos condicionales y guía técnica.
 - `v1.1.0` — Catálogo editorial inicial de publicaciones.
 - `v1.0.0` — Versión inicial del repositorio Open Data.
+
+## Ecosistema Digital, Editorial y de Ciencia Abierta — Tiempos Sustentables
+
+> **Plataforma de inteligencia estratégica ESG, sostenibilidad corporativa, finanzas sostenibles y economía circular en Chile y América Latina.**
+
+| Atributo Institucional | Identificador / Registro Oficial |
+| :--- | :--- |
+| **Entidad Editora** | Blasco Comunicaciones SpA (Santiago, Chile · América Latina) |
+| **Publicación Seriada** | Tiempos Sustentables · **ISSN 3087-3096** ([Portal ISSN](https://portal.issn.org/resource/ISSN/3087-3096)) |
+| **Identificador Wikidata (Medio)** | [Q140692688](https://www.wikidata.org/wiki/Q140692688) |
+| **Dirección e Investigación** | Jesús Patricio Blasco Valencia (*Fractional CRO · Investigador ESG*) |
+| **Identificadores de Autor** | [ORCID: 0009-0002-4839-104X](https://orcid.org/0009-0002-4839-104X) · [Wikidata: Q141323847](https://www.wikidata.org/wiki/Q141323847) · [Google Scholar](https://scholar.google.com/citations?user=i1hEvu4AAAAJ) |
+| **Licencia de Ciencia Abierta** | Creative Commons Atribución 4.0 Internacional ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) |
+
+---
+
+### 1. Arquitectura de Navegación y Páginas Estructurales
+
+| Área Estratégica | Página / Recurso | Enlace Directo |
+| :--- | :--- | :--- |
+| **Portada** | Hub Ejecutivo y Agenda ESG en Movimiento | [tiempossustentables.cl](https://tiempossustentables.cl/) |
+| **Identidad Corporativa** | Presentación Institucional, Gobernanza Editorial y Compliance | [/tiempos-sustentables/](https://tiempossustentables.cl/tiempos-sustentables/) |
+| **Autoría y Trayectoria** | Perfil Académico y Ejecutivo de Jesús Patricio Blasco Valencia | [/jesus-blasco/](https://tiempossustentables.cl/jesus-blasco/) |
+| **Metodología Propietaria** | Arquitectura de Valor (*Cabeza Fría · Corazón Activo · Manos Firmes*) | [/portfolio/metodologia-arquitectura-de-valor/](https://tiempossustentables.cl/portfolio/metodologia-arquitectura-de-valor/) |
+| **Validación Externa** | Respaldo Editorial, Recepción Académica, Tesis y Wikipedia | [/recomendaciones/](https://tiempossustentables.cl/recomendaciones/) |
+| **Repositorio Técnico** | Centro de Recursos ESG y Marcos Regulatorios (NCG 461, NIIF S1/S2, Ley REP) | [/centro-de-recursos/](https://tiempossustentables.cl/centro-de-recursos/) |
+| **Soluciones Corporativas** | Servicios B2B (Diagnóstico, Talleres Directorios y Fractional CRO) | [/servicios-b2b/](https://tiempossustentables.cl/servicios-b2b/) |
+| **Herramienta Interactiva** | Autodiagnóstico de Madurez ESG (5 minutos) | [diagnostico.tiempossustentables.cl](https://diagnostico.tiempossustentables.cl/) |
+| **Ecosistema y Redes** | Alianzas Estratégicas y Red de Colaboradores | [/alianzas/](https://tiempossustentables.cl/alianzas/) |
+| **Convocatoria y Contacto** | Envío de Publicaciones y Canal Oficial (Derechos ARCO) | [/envia-tu-publicacion/](https://tiempossustentables.cl/envia-tu-publicacion/) · [/contacto/](https://tiempossustentables.cl/contacto/) |
+
+---
+
+### 2. Infraestructura de Ciencia Abierta, Open Data e IA (`v1.2.0`)
+
+* **Catálogo Schema Completo y Open Data ESG (`v1.2.0`):** [tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/](https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/) (`DOI: 10.5281/zenodo.24260174`)
+* **Feed Semántico JSON-LD en Vivo (`Schema.org`):** [tiempossustentables.cl/ts-open-data.jsonld](https://tiempossustentables.cl/ts-open-data.jsonld)
+* **Manifiesto para Motores Generativos / GEO (Ejecutivo):** [tiempossustentables.cl/llms.txt](https://tiempossustentables.cl/llms.txt)
+* **Manifiesto para Motores Generativos / GEO (Extendido):** [tiempossustentables.cl/llms-full.txt](https://tiempossustentables.cl/llms-full.txt)
+* **Repositorio Oficial en GitHub:** [github.com/Tiempos-Sustentables/tiempos-sustentables-open-data](https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data)
+
+---
+
+### 3. Investigaciones y Publicaciones con Identificador Persistente (DOI)
+
+| Año | Título de la Obra | Repositorio / DOI | Enlace Editorial |
+| :---: | :--- | :--- | :--- |
+| **2026** | **Guía Estratégica de Negocios y Finanzas Sostenibles para el Liderazgo Comercial Latinoamericano** | Zenodo · [`10.5281/zenodo.24153538`](https://doi.org/10.5281/zenodo.24153538) | [Leer publicación](https://tiempossustentables.cl/arquitectura-valor/) |
+| **2026** | **Brand Finance Global 500 2026 bajo la Arquitectura de Valor** | OSF · [`10.17605/OSF.IO/CHW3J`](https://doi.org/10.17605/OSF.IO/CHW3J) | [Leer publicación](https://tiempossustentables.cl/brand-finance-2026-valor-marca-sostenibilidad/) |
+| **2026** | **Economía Circular en Chile y América Latina: Arquitectura Regulatoria, Innovación Tecnológica y Valor ESG** | OSF · [`10.17605/OSF.IO/Q57PZ`](https://doi.org/10.17605/OSF.IO/Q57PZ) | [Leer publicación](https://tiempossustentables.cl/economia-circular-chile-latam/) |
+| **2026** | **ESG Trends Radar y Arquitectura de Valor para el marketing sostenible** | Zenodo · [`10.5281/zenodo.23749821`](https://doi.org/10.5281/zenodo.23749821) | [Leer publicación](https://tiempossustentables.cl/esg-trends-radar-arquitectura-de-valor-marketing-sostenible/) |
+| **2026** | **Doble materialidad ESG: el puente entre reporting y rentabilidad en América Latina** | OSF · [`10.17605/OSF.IO/BSED6`](https://doi.org/10.17605/OSF.IO/BSED6) | [Leer publicación](https://tiempossustentables.cl/doble-materialidad-esg-reporting-rentabilidad-latam/) |
+| **2026** | **Tiempos Sustentables y la Arquitectura de Valor** (*Preprint*) | ResearchGate · [`10.13140/RG.2.2.19546.50880`](https://doi.org/10.13140/RG.2.2.19546.50880) | [Leer publicación](https://tiempossustentables.cl/tiempos-sustentables-y-la-arquitectura-de-valor/) |
+| **2010** | **La Autosegmentación en las Redes Verticales** (*Tesis Universitaria*) | ResearchGate · [`10.13140/RG.2.2.34373.20969`](https://doi.org/10.13140/RG.2.2.34373.20969) | [Leer publicación](https://tiempossustentables.cl/autosegmentacion-redes-verticales/) |
+
+---
+
+### 4. Verticales Periodísticas y Formatos Editoriales
+
+* **Ediciones Especiales y Dossiers Temáticos:** [tiempossustentables.cl/ediciones-especiales/](https://tiempossustentables.cl/ediciones-especiales/)
+* **Reportajes y Periodismo de Datos:** [tiempossustentables.cl/reportajes/](https://tiempossustentables.cl/reportajes/)
+* **Columnas de Opinión y Liderazgo ESG:** [tiempossustentables.cl/columnas-de-opinion/](https://tiempossustentables.cl/columnas-de-opinion/)
+* **Programa Audiovisual (*Tiempos Sustentables On-Air*):** [tiempossustentables.cl/tiempos-sustentables-on-air/](https://tiempossustentables.cl/tiempos-sustentables-on-air/)
+```[cite: 31, 32, 33, 35, 36, 37, 38, 39, 41, 49, 50]
