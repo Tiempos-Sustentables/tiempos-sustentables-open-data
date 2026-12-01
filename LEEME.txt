@@ -48,3 +48,86 @@ no como hechos comprobados externamente. Revisarlos antes de cualquier despliegu
 VALIDACIÓN
 JSON parseable; IDs únicos; referencias @id resueltas en el grafo;
 NO se certifica indexación, reconocimiento de entidades o resultados enriquecidos.
+
+ECOSISTEMA DIGITAL, EDITORIAL Y DE CIENCIA ABIERTA - TIEMPOS SUSTENTABLES
+Plataforma de inteligencia estrategica ESG, sostenibilidad corporativa, finanzas sostenibles y economia circular en Chile y America Latina.
+
+1. IDENTIDAD INSTITUCIONAL Y AUTORIDAD
+Entidad Editora : Blasco Comunicaciones SpA (Santiago, Chile - America Latina)
+Publicacion Seriada : Tiempos Sustentables | ISSN 3087-3096
+Registro Oficial ISSN : https://portal.issn.org/resource/ISSN/3087-3096
+Identificador Wikidata (Medio) : https://www.wikidata.org/wiki/Q140692688
+Direccion e Investigacion : Jesus Patricio Blasco Valencia (Fractional CRO - Investigador ESG)
+ORCID : https://orcid.org/0009-0002-4839-104X
+Identificador Wikidata (Autor) : https://www.wikidata.org/wiki/Q141323847
+Google Scholar : https://scholar.google.com/citations?user=i1hEvu4AAAAJ
+Licencia de Ciencia Abierta : Creative Commons Atribucion 4.0 Internacional (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+
+2. ARQUITECTURA DE NAVEGACION Y PAGINAS ESTRUCTURALES
+- Portada (Hub Ejecutivo y Agenda ESG en Movimiento):
+  https://tiempossustentables.cl/
+- Identidad Corporativa (Presentacion Institucional, Gobernanza Editorial y Compliance):
+  https://tiempossustentables.cl/tiempos-sustentables/
+- Autoria y Trayectoria (Perfil Academico y Ejecutivo de Jesus Patricio Blasco Valencia):
+  https://tiempossustentables.cl/jesus-blasco/
+- Metodologia Propietaria (Arquitectura de Valor: Cabeza Fria, Corazon Activo, Manos Firmes):
+  https://tiempossustentables.cl/portfolio/metodologia-arquitectura-de-valor/
+- Validacion Externa (Respaldo Editorial, Recepcion Academica, Tesis y Wikipedia):
+  https://tiempossustentables.cl/recomendaciones/
+- Repositorio Tecnico (Centro de Recursos ESG y Marcos Regulatorios NCG 461, NIIF S1/S2, Ley REP):
+  https://tiempossustentables.cl/centro-de-recursos/
+- Soluciones Corporativas (Servicios B2B: Diagnostico, Talleres Directorios y Fractional CRO):
+  https://tiempossustentables.cl/servicios-b2b/
+- Herramienta Interactiva (Autodiagnostico de Madurez ESG en 5 minutos):
+  https://diagnostico.tiempossustentables.cl/
+- Ecosistema y Redes (Alianzas Estrategicas y Red de Colaboradores):
+  https://tiempossustentables.cl/alianzas/
+- Convocatoria Abierta (Envianos tu Publicacion):
+  https://tiempossustentables.cl/envia-tu-publicacion/
+- Canal Oficial de Contacto y Derechos ARCO:
+  https://tiempossustentables.cl/contacto/
+
+3. INFRAESTRUCTURA DE CIENCIA ABIERTA, OPEN DATA E IA (v1.2.0)
+- Catalogo Schema Completo y Open Data ESG (v1.2.0 | DOI: 10.5281/zenodo.24260174):
+  https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/
+- Feed Semantico JSON-LD en Vivo (Schema.org):
+  https://tiempossustentables.cl/ts-open-data.jsonld
+- Manifiesto para Motores Generativos / GEO (Version Ejecutiva):
+  https://tiempossustentables.cl/llms.txt
+- Manifiesto para Motores Generativos / GEO (Version Extendida):
+  https://tiempossustentables.cl/llms-full.txt
+- Repositorio Oficial en GitHub:
+  https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data
+
+4. INVESTIGACIONES Y PUBLICACIONES CON IDENTIFICADOR PERSISTENTE (DOI)
+- [2026] Guia Estrategica de Negocios y Finanzas Sostenibles para el Liderazgo Comercial Latinoamericano
+  Repositorio: Zenodo | DOI: 10.5281/zenodo.24153538
+  Enlace: https://tiempossustentables.cl/arquitectura-valor/
+- [2026] Brand Finance Global 500 2026 bajo la Arquitectura de Valor
+  Repositorio: OSF | DOI: 10.17605/OSF.IO/CHW3J
+  Enlace: https://tiempossustentables.cl/brand-finance-2026-valor-marca-sostenibilidad/
+- [2026] Economia Circular en Chile y America Latina: Arquitectura Regulatoria, Innovacion Tecnologica y Valor ESG
+  Repositorio: OSF | DOI: 10.17605/OSF.IO/Q57PZ
+  Enlace: https://tiempossustentables.cl/economia-circular-chile-latam/
+- [2026] ESG Trends Radar y Arquitectura de Valor para el marketing sostenible
+  Repositorio: Zenodo | DOI: 10.5281/zenodo.23749821
+  Enlace: https://tiempossustentables.cl/esg-trends-radar-arquitectura-de-valor-marketing-sostenible/
+- [2026] Doble materialidad ESG: el puente entre reporting y rentabilidad en America Latina
+  Repositorio: OSF | DOI: 10.17605/OSF.IO/BSED6
+  Enlace: https://tiempossustentables.cl/doble-materialidad-esg-reporting-rentabilidad-latam/
+- [2026] Tiempos Sustentables y la Arquitectura de Valor (Preprint)
+  Repositorio: ResearchGate | DOI: 10.13140/RG.2.2.19546.50880
+  Enlace: https://tiempossustentables.cl/tiempos-sustentables-y-la-arquitectura-de-valor/
+- [2010] La Autosegmentacion en las Redes Verticales (Tesis Universitaria)
+  Repositorio: ResearchGate | DOI: 10.13140/RG.2.2.34373.20969
+  Enlace: https://tiempossustentables.cl/autosegmentacion-redes-verticales/
+
+5. VERTICALES PERIODISTICAS Y FORMATOS EDITORIALES
+- Ediciones Especiales y Dossiers Tematicos:
+  https://tiempossustentables.cl/ediciones-especiales/
+- Reportajes y Periodismo de Datos:
+  https://tiempossustentables.cl/reportajes/
+- Columnas de Opinion y Liderazgo ESG:
+  https://tiempossustentables.cl/columnas-de-opinion/
+- Programa Audiovisual (Tiempos Sustentables On-Air):
+  https://tiempossustentables.cl/tiempos-sustentables-on-air/
