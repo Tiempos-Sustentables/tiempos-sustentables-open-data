@@ -2,12 +2,15 @@
   "@context": "https://schema.org",
   "@type": "DataFeed",
   "name": "Catálogo de publicaciones y registros digitales de Tiempos Sustentables",
-  "dateModified": "2026-10-31",
+  "dateModified": "2026-12-01",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "dataFeedElement": [
     {
       "item": {
-        "@type": ["Report", "ScholarlyArticle"],
+        "@type": [
+          "Report",
+          "ScholarlyArticle"
+        ],
         "name": "Brand Finance Global 500 2026 bajo la Arquitectura de Valor",
         "url": "https://tiempossustentables.cl/brand-finance-2026-valor-marca-sostenibilidad/",
         "datePublished": "2026-05-28",
@@ -24,8 +27,16 @@
           "https://archive.org/details/osf-registrations-chw3j-v1",
           "https://tiempossustentables.cl/wp-content/uploads/2026/05/brand-finance-2026-arquitectura-de-valor.pdf"
         ],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
@@ -48,14 +59,25 @@
           "https://archive.org/details/osf-registrations-q57pz-v1",
           "https://tiempossustentables.cl/wp-content/uploads/2026/09/economia-circular-chile-latam.pdf"
         ],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
       "item": {
-        "@type": ["Article", "Report"],
+        "@type": [
+          "Article",
+          "Report"
+        ],
         "name": "Doble materialidad ESG: el puente entre reporting y rentabilidad en América Latina",
         "url": "https://tiempossustentables.cl/doble-materialidad-esg-reporting-rentabilidad-latam/",
         "datePublished": "2026-07-29",
@@ -71,38 +93,68 @@
           "https://doi.org/10.17605/OSF.IO/BSED6",
           "https://archive.org/details/osf-registrations-bsed6-v1"
         ],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
       "item": {
-        "@type": ["Report", "ScholarlyArticle"],
+        "@type": [
+          "Report",
+          "ScholarlyArticle"
+        ],
         "name": "Guía Estratégica de Negocios y Finanzas Sostenibles para el Liderazgo Comercial Latinoamericano",
         "url": "https://tiempossustentables.cl/arquitectura-valor/",
         "datePublished": "2026-05-26",
-        "dateModified": "2026-10-31",
-        "doi": "10.5281/zenodo.20443605",
-        "guid": "22784717",
-        "guid_doi": "10.5281/zenodo.22784717",
-        "documentation_url": "https://zenodo.org/records/22784717",
+        "dateModified": "2026-12-01",
+        "doi": "10.5281/zenodo.24153538",
+        "guid": "24153538",
+        "guid_doi": "10.5281/zenodo.24153538",
+        "documentation_url": "https://zenodo.org/records/24153538",
         "repository": "Zenodo",
         "sameAs": [
+          "https://doi.org/10.5281/zenodo.24153538",
+          "https://zenodo.org/records/24153538",
+          "https://doi.org/10.5281/zenodo.20443604",
           "https://doi.org/10.5281/zenodo.20443605",
-          "https://zenodo.org/doi/10.5281/zenodo.20443605",
           "https://doi.org/10.5281/zenodo.22784717",
-          "https://zenodo.org/records/22784717",
           "https://tiempossustentables.cl/wp-content/uploads/2026/05/guia-estrategica-de-negocios-y-finanzas-sostenibles-para-el-liderazgo-comercial-latinoamericano.pdf"
         ],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
-        "license": "https://creativecommons.org/licenses/by/4.0/"
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "doi_url": "https://doi.org/10.5281/zenodo.24153538",
+        "version": "v3",
+        "related_dois": [
+          "10.5281/zenodo.20443604",
+          "10.5281/zenodo.20443605",
+          "10.5281/zenodo.22784717"
+        ]
       }
     },
     {
       "item": {
-        "@type": ["ScholarlyArticle", "Report"],
+        "@type": [
+          "ScholarlyArticle",
+          "Report"
+        ],
         "name": "Tiempos Sustentables y la Arquitectura de Valor",
         "url": "https://tiempossustentables.cl/tiempos-sustentables-y-la-arquitectura-de-valor/",
         "datePublished": "2026-09-02",
@@ -118,14 +170,25 @@
           "https://www.researchgate.net/publication/413879666_Tiempos_Sustentables_y_la_Arquitectura_de_Valor/",
           "https://upload.wikimedia.org/wikipedia/commons/2/29/Tiempos_Sustentables_y_la_Arquitectura_de_Valor.pdf"
         ],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
       "item": {
-        "@type": ["ScholarlyArticle", "Report"],
+        "@type": [
+          "ScholarlyArticle",
+          "Report"
+        ],
         "name": "El Nuevo Paradigma de la Sostenibilidad y su Recepción Estratégica",
         "url": "https://tiempossustentables.cl/el-nuevo-paradigma-de-la-sostenibilidad/",
         "datePublished": "2026-09-28",
@@ -136,14 +199,26 @@
         "guid_doi": null,
         "documentation_url": null,
         "repository": "Pendiente de depósito",
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
       "item": {
-        "@type": ["Report", "SoftwareSourceCode", "Dataset"],
+        "@type": [
+          "Report",
+          "SoftwareSourceCode",
+          "Dataset"
+        ],
         "name": "ESG Trends Radar y Arquitectura de Valor para el marketing sostenible",
         "url": "https://github.com/Tiempos-Sustentables/arquitectura-valor-marketing-sostenible/tree/v1.4.1",
         "dateModified": "2026-10-31",
@@ -153,9 +228,19 @@
         "guid_doi": null,
         "documentation_url": "https://github.com/Tiempos-Sustentables/arquitectura-valor-marketing-sostenible/tree/v1.4.1",
         "repository": "GitHub",
-        "sameAs": ["https://doi.org/10.5281/zenodo.23749821"],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.23749821"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
@@ -163,18 +248,36 @@
       "item": {
         "@type": "Dataset",
         "name": "Tiempos Sustentables Open Data",
-        "url": "https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data",
-        "dateModified": "2026-10-31",
-        "doi": "10.5281/zenodo.23618645",
-        "version": "v.f",
-        "guid": null,
-        "guid_doi": null,
-        "documentation_url": "https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data/tree/v.f",
+        "url": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/",
+        "dateModified": "2026-12-01",
+        "doi": "10.5281/zenodo.24260174",
+        "version": "v1.2.0",
+        "guid": "24260174",
+        "guid_doi": "10.5281/zenodo.24260174",
+        "documentation_url": "https://zenodo.org/records/24260174",
         "repository": "GitHub",
-        "sameAs": ["https://doi.org/10.5281/zenodo.23618645"],
-        "author": {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
-        "license": "https://creativecommons.org/licenses/by/4.0/"
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24260174",
+          "https://zenodo.org/records/24260174",
+          "https://doi.org/10.5281/zenodo.23618645",
+          "https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Jesús Patricio Blasco Valencia",
+          "identifier": "https://orcid.org/0009-0002-4839-104X"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "doi_url": "https://doi.org/10.5281/zenodo.24260174",
+        "canonical_url": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/",
+        "related_dois": [
+          "10.5281/zenodo.23618645"
+        ]
       }
     },
     {
@@ -193,13 +296,20 @@
           "https://osf.io/76v4j",
           "https://archive.org/details/osf-registrations-76v4j-v1"
         ],
-        "publisher": {"@type":"Organization","name":"Tiempos Sustentables","url":"https://tiempossustentables.cl/"},
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tiempos Sustentables",
+          "url": "https://tiempossustentables.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
       "item": {
-        "@type": ["ScholarlyArticle", "Thesis"],
+        "@type": [
+          "ScholarlyArticle",
+          "Thesis"
+        ],
         "name": "La Autosegmentación en las Redes Verticales",
         "url": "https://tiempossustentables.cl/autosegmentacion-redes-verticales/",
         "datePublished": "2010-01-01",
@@ -215,11 +325,25 @@
           "https://tiempossustentables.cl/wp-content/uploads/2026/07/autosegmentacion-redes-verticales.pdf"
         ],
         "author": [
-          {"@type":"Person","name":"Jesús Patricio Blasco Valencia","identifier":"https://orcid.org/0009-0002-4839-104X"},
-          {"@type":"Person","name":"Julio Orellana"},
-          {"@type":"Person","name":"Hiang Melcher"}
+          {
+            "@type": "Person",
+            "name": "Jesús Patricio Blasco Valencia",
+            "identifier": "https://orcid.org/0009-0002-4839-104X"
+          },
+          {
+            "@type": "Person",
+            "name": "Julio Orellana"
+          },
+          {
+            "@type": "Person",
+            "name": "Hiang Melcher"
+          }
         ],
-        "publisher": {"@type":"Organization","name":"Universidad Andrés Bello","url":"https://www.unab.cl/"},
+        "publisher": {
+          "@type": "Organization",
+          "name": "Universidad Andrés Bello",
+          "url": "https://www.unab.cl/"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       }
     }

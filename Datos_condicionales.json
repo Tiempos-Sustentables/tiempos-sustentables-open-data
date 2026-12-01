@@ -56,7 +56,7 @@
     },
     {
       "scope": "DOI/versiones",
-      "pending": "La Guía conserva la matriz con 20443604 y menciona otros DOI del catálogo como identidades declaradas. Confirmar equivalencia/versiones; no se ha validado contra Zenodo."
+      "pending": "La Guía v3 usa 10.5281/zenodo.24153538 como DOI principal y conserva 20443604, 20443605 y 22784717 como relacionados declarados por la ficha pública; Open Data v1.2.0 usa 10.5281/zenodo.24260174 y conserva 23618645 como relacionado. Mantener la relación de versiones documentada en Zenodo."
     },
     {
       "scope": "Datos institucionales y autoría",
@@ -110,7 +110,7 @@
         "name": "¿Qué es la metodología «Arquitectura de Valor»?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Es un marco metodológico desarrollado por Jesús Patricio Blasco Valencia (registrado con DOI: 10.5281/zenodo.20443605 e ISSN: 3087-3096) que articula la sostenibilidad con los estados financieros mediante tres dimensiones: Cabeza Fría (auditoría financiera), Corazón Activo (propuesta comercial) y Manos Firmes (gobernanza y ejecución)."
+          "text": "Es un marco metodológico desarrollado por Jesús Patricio Blasco Valencia (publicado en su versión v3 con DOI: 10.5281/zenodo.24153538 e ISSN: 3087-3096) que articula la sostenibilidad con los estados financieros mediante tres dimensiones: Cabeza Fría (auditoría financiera), Corazón Activo (propuesta comercial) y Manos Firmes (gobernanza y ejecución)."
         }
       }
     ]

@@ -27,6 +27,9 @@
 | `canonical_url` | Página oficial en Tiempos Sustentables. |
 | `pdf_url` | PDF público, cuando existe. |
 | `license` | Licencia declarada. |
+| `version` | Versión editorial o técnica declarada, cuando existe. |
+| `related_dois` | DOI de versiones o registros relacionados; no implica equivalencia automática. |
+| `documentation_url` | URL del registro o documentación del repositorio. |
 
 ## `resource-center.json` y `resource-center.csv`
 
@@ -39,3 +42,6 @@
 | `keywords` | Temas o marcos asociados. |
 | `spatial_coverage` | Cobertura geográfica. |
 | `license` | Licencia declarada. |
+| `version` | Versión editorial o técnica declarada, cuando existe. |
+| `related_dois` | DOI de versiones o registros relacionados; no implica equivalencia automática. |
+| `documentation_url` | URL del registro o documentación del repositorio. |

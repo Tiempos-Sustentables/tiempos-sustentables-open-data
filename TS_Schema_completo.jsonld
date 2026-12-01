@@ -548,25 +548,27 @@
       "mainEntityOfPage": {
         "@id": "https://tiempossustentables.cl/arquitectura-valor/#webpage"
       },
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-01",
       "isPartOf": {
         "@id": "https://tiempossustentables.cl/#periodical"
       },
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "DOI",
-        "value": "10.5281/zenodo.20443604",
-        "url": "https://doi.org/10.5281/zenodo.20443604"
+        "value": "10.5281/zenodo.24153538",
+        "url": "https://doi.org/10.5281/zenodo.24153538"
       },
       "sameAs": [
+        "https://doi.org/10.5281/zenodo.24153538",
+        "https://zenodo.org/records/24153538",
         "https://doi.org/10.5281/zenodo.20443604",
-        "https://zenodo.org/doi/10.5281/zenodo.20443604",
-        "https://doi.org/10.5281/zenodo.22784717",
-        "https://doi.org/10.5281/zenodo.20443605"
+        "https://doi.org/10.5281/zenodo.20443605",
+        "https://doi.org/10.5281/zenodo.22784717"
       ],
       "associatedMedia": {
         "@id": "https://tiempossustentables.cl/wp-content/uploads/2026/05/guia-estrategica-de-negocios-y-finanzas-sostenibles-para-el-liderazgo-comercial-latinoamericano.pdf#pdf"
-      }
+      },
+      "version": "v3"
     },
     {
       "@type": "WebPage",
@@ -1051,8 +1053,8 @@
         "Dataset",
         "SoftwareSourceCode"
       ],
-      "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#work",
-      "url": "https://tiempossustentables.cl/tiempos-sustentables-open-data/",
+      "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#work",
+      "url": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/",
       "name": "Tiempos Sustentables Open Data",
       "headline": "Tiempos Sustentables Open Data",
       "description": "Repositorio público de datos estructurados sobre publicaciones, recursos y autoría de Tiempos Sustentables.",
@@ -1074,41 +1076,43 @@
         "Chile"
       ],
       "mainEntityOfPage": {
-        "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#webpage"
+        "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#webpage"
       },
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-01",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "DOI",
-        "value": "10.5281/zenodo.23618645",
-        "url": "https://doi.org/10.5281/zenodo.23618645"
+        "value": "10.5281/zenodo.24260174",
+        "url": "https://doi.org/10.5281/zenodo.24260174"
       },
       "sameAs": [
+        "https://doi.org/10.5281/zenodo.24260174",
+        "https://zenodo.org/records/24260174",
         "https://doi.org/10.5281/zenodo.23618645",
-        "https://zenodo.org/doi/10.5281/zenodo.23618645",
-        "https://doi.org/10.5281/zenodo.23618644"
+        "https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data"
       ],
-      "codeRepository": "https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data"
+      "codeRepository": "https://github.com/Tiempos-Sustentables/tiempos-sustentables-open-data",
+      "version": "v1.2.0"
     },
     {
       "@type": "WebPage",
-      "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#webpage",
-      "url": "https://tiempossustentables.cl/tiempos-sustentables-open-data/",
+      "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#webpage",
+      "url": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/",
       "name": "Tiempos Sustentables Open Data",
       "inLanguage": "es-CL",
       "isPartOf": {
         "@id": "https://tiempossustentables.cl/#website"
       },
       "mainEntity": {
-        "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#work"
+        "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#work"
       },
       "breadcrumb": {
-        "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#breadcrumb"
+        "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#breadcrumb",
+      "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1120,7 +1124,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Tiempos Sustentables Open Data",
-          "item": "https://tiempossustentables.cl/tiempos-sustentables-open-data/"
+          "item": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/"
         }
       ]
     },
@@ -1463,7 +1467,7 @@
           "@type": "ListItem",
           "position": 7,
           "item": {
-            "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#work"
+            "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#work"
           }
         },
         {
@@ -1742,7 +1746,7 @@
           "@type": "ListItem",
           "position": 4,
           "item": {
-            "@id": "https://tiempossustentables.cl/tiempos-sustentables-open-data/#work"
+            "@id": "https://tiempossustentables.cl/centro-de-recursos/tiempos-sustentables-open-data/#work"
           }
         }
       ]
