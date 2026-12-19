@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "Si usa esta metodología, cítela como se indica a continuación."
+type: dataset
+title: "Metodología de Arquitectura de Valor: Inteligencia ESG para Decisiones Estratégicas"
+version: "4.1"
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://tiempossustentables.cl/portfolio/metodologia-arquitectura-de-valor/"
+authors:
+  - family-names: "Blasco Valencia"
+    given-names: "Jesús Patricio"
+    orcid: "https://orcid.org/0009-0002-4839-104X"
+    affiliation: "Tiempos Sustentables"
+keywords:
+  - ESG
+  - doble materialidad
+  - economía circular
+  - sostenibilidad corporativa
+  - liderazgo comercial B2B
+  - América Latina
+references:
+  - type: generic
+    title: "Guía Estratégica de Negocios y Finanzas Sostenibles para el Liderazgo Comercial Latinoamericano"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    year: 2026
+    publisher: {name: "Zenodo"}
+    doi: "10.5281/zenodo.24153538"
+  - type: generic
+    title: "Brand Finance Global 500 2026 bajo la Arquitectura de Valor"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    year: 2026
+    publisher: {name: "OSF"}
+    doi: "10.17605/OSF.IO/CHW3J"
+  - type: generic
+    title: "Doble materialidad ESG: el puente entre reporting y rentabilidad en América Latina"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    year: 2026
+    publisher: {name: "OSF"}
+    doi: "10.17605/OSF.IO/BSED6"
+  - type: generic
+    title: "Economía Circular en Chile y América Latina: Arquitectura Regulatoria, Innovación Tecnológica y Valor ESG hacia 2026"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    year: 2026
+    publisher: {name: "OSF"}
+    doi: "10.17605/OSF.IO/Q57PZ"
+  - type: generic
+    title: "ESG Trends Radar y Arquitectura de Valor para el marketing sostenible"
+    version: "1.4.1"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    year: 2026
+    publisher: {name: "Zenodo"}
+    doi: "10.5281/zenodo.23749821"
+  - type: generic
+    title: "Tiempos Sustentables y la Arquitectura de Valor"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    publisher: {name: "ResearchGate"}
+    doi: "10.13140/RG.2.2.19546.50880"
+  - type: generic
+    title: "La Autosegmentación en las Redes Verticales"
+    authors: [{family-names: "Blasco Valencia", given-names: "Jesús Patricio"}]
+    publisher: {name: "ResearchGate"}
+    doi: "10.13140/RG.2.2.34373.20969"
